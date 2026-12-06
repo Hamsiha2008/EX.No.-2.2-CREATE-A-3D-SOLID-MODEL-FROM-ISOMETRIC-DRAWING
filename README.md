@@ -105,8 +105,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 ## OUTPUT:
-<img width="922" height="700" alt="Screenshot 2026-11-17 001712" src="https://github.com/user-attachments/assets/f54cbd62-b233-40e4-8e64-a835ab85ef5a" />
-<img width="795" height="564" alt="Screenshot 2026-11-17 001732" src="https://github.com/user-attachments/assets/387ffc71-7a8f-436d-bed2-2645ddb077a3" />
+
+<img width="1067" height="758" alt="EX 2 2" src="https://github.com/user-attachments/assets/bb9bcf0c-4545-4b5e-9897-269a5a2a28e2" />
 
 
 ## RESULT: 
